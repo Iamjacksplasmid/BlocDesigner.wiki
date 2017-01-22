@@ -4,36 +4,44 @@ Okay, so, my experience with every phase of the design process is low, so I chos
 
 ###Discovery Phase
 * Strengths
- * 
+ * I have fairly strong communication skills, so stakeholder interviews would likely be an area I was strong in.
+ * People tend to be extremely comfortable with speaking candidly around me; we've all worked on projects where owners or stakeholders - for various, often valid reasons - withheld information that might affect development decisions, even if that information is privileged.  On numerous occassions in my professional career, people in upper level positions have shared such information with me, and whether it was because they trusted me or was simply due to a momentary lapse of judgement while swept up in conversation, that information was almost always objectively useful, and would not have been available to my team under normal circumstances.
 * Weaknesses
- * 
+ * When asked for timelines, I tend to give myself fairly generous buffers; my former career involved deadlines that were often set by sales teams who had a limited understanding of the actual engineering process.  As a result, my reflexive process is to figure out how long it _should_ take, then add at least 40% to that length of time when responding to stakeholders about how long it _will_ take.  In my experience, sales/stakeholders/owners are usually glad I did this after the project is done, but they _hate_ it at the time.  I'll need to become more confident in quoting timelines and sticking to them.
+ * I have ADD and I'm pretty terrible at tasks that aren't mentally engaging in the long-term.  I can handle drafting technical specs and creating the relatively boilerplate documentation that is often associated with the deliverables at this phase, but my performance in this arena won't be the reason anybody is keeping me around.
 
 ###Strategy Phase
 * Strengths
- * 
+ * My strengths here are relatively similar to the ones in the discovery phase.  I'm personable, so I'll do well with user interviews/research.
+ * I'm a lateral thinker; I'm likely to bring a lot to a team when studying results and the implications of those results.  I tend to think in broad terms and gather knowledge on something by examining how it interacts with other elements of its ecosystem, which often leads to insights that might not be obvious to someone examining the same subject at face value.
 * Weaknesses
- * 
+ * Same weaknesses as the discovery phase too...I won't be half as good at organizing the gathered data as I was at gathering it, or as I will be at then analyzing and drawing conclusions from it.
 
 ###Information Architecture
 * Strengths
- * 
+ * While structure is generally a weak point for me as stated previously, this is the phase where the structural aspects becomes intellectually stimulating to me; at this point, it becomes less about gathering information and more about applying that information to create something from it, which is something I am intrinsically drawn to and that I'm good at doing.  Put more simply, the prior steps were defining function, whereas this is the first step where we begin to apply concrete form to that function, and I'm at my best at that crossroads. 
 * Weaknesses
- * 
+ * I tend to overfocus and put more time than necessary into things if I'm not careful; at this phase, we're defining the initial framework of the end product, so it's probably more important to get something done and iterate on it rapidly than it is to pour a huge amount of energy into it before it receives feedback.  I can almost guarantee that I'll have to be vigilant at this phase if I don't want to waste an entire night "fixing" structural issues that would've taken 5 minutes to fix if I'd just stopped after the first hour and let somebody run a usability test in the morning.
 
 ###Visual Design
 * Strengths
- * 
+ * I am extremely passionate about every element of this phase; the concept of communication is important to me at a fundamental level, and visual design holds special value to me due to its ability to communicate in novel ways that neatly sidestep many of the limitations of linguistic communication.
+ * I believe those same values position me well compared to others when it comes to many of the common shortfalls of visual designers; while I appreciate aesthetics and I wouldn't want to create a product that is completely devoid of my influence, I would prefer the signature of my work to be that it always communicates my client's vision to their user base as effectively as possible.  A recognizable aesthetic is less important to me than a recognizable standard of quality, so I'm likely to be enthusiastic about feedback and changes when others in the same position might take it personally.
+ * At the same time, I'm likely to take my role as a visual designer seriously; if a client makes a choice that I believe will dramatically compromise the strength of their own message, I'm likely to communicate that to them in a constructive, user-focused way.  "In my experience, users have very *polarized* responses to Comic Sans" rather than "I don't think Comic Sans is appropriate here", or "I don't like Comic Sans".
 * Weaknesses
- * 
+ * Same over-focusing issues as the previous phase; will have to maintain discipline to not play around picking the best shade of red for an hour and a half.
+ * The passion I have for communication and design is likely to occassionally be a double-edged sword; I make it a priority to try to always be receptive to feedback, to be thoughtful/objective in my own advice, and to only offer it when I think it's important.  That's all good, but it does also mean that I'm likely to be especially disheartened if I feel like my input is not valued...if a client cut me off and dismissively said, "I don't care what other people think, I like Comic Sans, use that", it would probably require a great deal of effort from that moment forward for me to continue to feel invested in the project.  So maybe that's something I need to work on. 
 
 ###Development
 * Strengths
- * 
+ * I love coding probably as much as I love visual design, for similar reasons; visual design is compelling as a form of communication that is universal and pre-linguistic, but at its core, coding is communicating in a way so old that it predates life entirely.  The linguistic core of every coding language - constants, variables, functions, decisions, loops - are concepts so foundational that our entire understanding of reality and existence is built upon their infallibility.  There's a great sense of satisfaction for me in knowing that when I sit down to write code, I am setting out to solve a problem that has a definitive solution, and my ability to find it will be dependent upon how completely I understand its logic.  Framing it in this way makes it easy to stay committed to finding solutions when I get stuck, since I feel like I'm bettering myself simply by _trying_ to solve the problem.
 * Weaknesses
- * 
+ * If I don't feel like I know a programming language really well, I'm much more likely to consult API documentation and take the long road to finding a solution instead of just looking it up on stackoverflow, and that's largely because of the very same fundamental values that are associated with my strengths in coding.  In a professional environment, I would likely just copy paste a solution and make something kludgey if the alternative is not shipping on time, but it would bother me that I hadn't known how to solve it, and it would be important to me to go back and resolve it myself later, or to make sure it was resolved if I were working with a larger team.  Maybe too much pride in my work, and I might need to get more comfortable with just asking my betters to help me when I get stuck, but I suspect that won't be a problem by the time I'm done here.
+ * If I get really stuck on a problem, I can over-focus on it in a similar manner to what I described in the last two phases.  If I still don't reach a solution, it will be really hard to get rolling on it again the next day...I really get going when I get going, but it also takes me a longer than usual (I think, I'm not entirely sure) to get rolling at that speed again if I stop.
+ * I have a lot of experience in teaching myself coding, but no formal experience, and no experience working with a team.  I'm kind of a jerk about commenting sometimes...if I think I'm going to be the only one looking at it, I probably didn't comment it well.  I'll have to make an active effort to be more disciplined about that as we move forward.
 
 ###Launch
 * Strengths
- * 
+ * I've worked for tech startups as a drafter, so I actually have more experience than most working in the hectic environment of a software/product launch.  I'm comfortable in it.  Maybe a little ranty, but nothing too dramatic.
 * Weaknesses
- * 
+ * I'll likely struggle with a lot of the actual deliverables at this phase for the same reason I predicted difficulty at the Discovery and Strategy phases; at this point, any deliverable that isn't the finished product is analysis and documentation of the finished product, and while I can deliver those materials, they really aren't my strong suit.
