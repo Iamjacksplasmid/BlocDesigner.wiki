@@ -34,10 +34,14 @@
     <br><h4>The Son of Man, Oil on canvas, 1964</h4>
 </div>
 
+***
+
 * **What feeling does the artwork convey?**
- * Close inspection of *The Son of Man* creates a sort of churning sensation mentally; the left elbow bending in an unnatural way coupled with its being shrouded in darkness implies a fraying of reality that is intentionally obfuscated, but the eye peeking out from behind the apple feels like reality attempting to assert itself and maintain its identity.
+ * Close inspection of *The Son of Man* creates a sensation of vulnerability, or exposure to the uncontrollable and otherworldly; the subject's left elbow bends in an unnatural way, pushing the left hand into darkness in the background.  At the same time, an apple floats in front of the man's face as he seems to be trying to peek at you from behind it; what can be made out of his face doesn't seem at all unusual or unsettling, and he doesn't seem at all bothered by this invasion of the surreal that fills his field of vision and obscures him.  In the background, an unadorned wall, and a dreamlike misty sky which blends seamlessly with an endless sea, stretching to the horizon.  Simultaneously chaotic and peaceful, free and obstructed.  A juxtaposition of the natural and unnatural.
 * **How do you interpret the work of art?**
+ * I don't think there is any deeper meaning to this art; in Magritte's own words, the interpretation isn't in seeking a solution or interpretation, but rather in letting that go and simply allowing it to wash over you.  I think the most interesting thing is the contrast of the two unreal elements; one belongs to the man (the arm), whereas one belongs to his world (the apple).  The one he controls, he hides in shadow; an act of shame.  The one he does not control, he seems indifferent to; he isn't trying to peek around the apple, or making any effort to stop it from obscuring his perception of the world, but he isn't welcoming it either.  He seems to simply accept its presence; a single obstacle in a setting otherwise noteworthy for its seeming endlessness. 
 * **Explain your understanding of the art.**
+ * Magritte stated that this was a self-portrait; if there is any deeper meaning, it is perhaps that he feels isolated by his art, and by the way his unique perspective fills his world, but occludes him from experiencing it through any other lens.  On the other hand, Magritte scolded people for such explanations of his work; perhaps it is simply an attempt to truly capture the sensation of the unknown and the surreal.  The unnerving sensation that accompanies interactions with the things we don't understand; that simultaneous feeling of joy, fear, doubt, and wonder that only comes when the boundaries of one's reality become difficult to discern.  A primal sensation. 
 
 ***
 
