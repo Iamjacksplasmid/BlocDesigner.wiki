@@ -1,5 +1,3 @@
-#Checkpoint 10: Color
-
 Website
 Color Scheme
 What do the colors say about their product?
