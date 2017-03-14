@@ -1,6 +1,9 @@
 Website
+
 Color Scheme
+
 What do the colors say about their product?
+
 How does it influence their design?
 
 [Penny Arcade](https://www.penny-arcade.com/)
